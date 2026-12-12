@@ -1,112 +1,44 @@
 # Polina Shumilina
 
-Computer Science Student • Builder of Human-Centered Tech • Software, Data & Design
+**Software & AI Engineer | Founder of Calcebra | Computer Science Student**
 
-I build projects that sit between software, design, and real-world impact — from data tools and full-stack apps to accessibility-focused prototypes and sustainability tech. I enjoy creating things that are not only functional, but thoughtful, useful, and visually clear.
+I build applied AI systems, full-stack software, and data tools that solve real problems. My work spans educational technology, clinical research, decision-support systems, computer vision, and hardware–software integration.
 
-* * *
+[Calcebra](https://calcebra.com) · [LinkedIn](https://www.linkedin.com/in/polina-i-shumilina) · [Email](mailto:pshumilina15@gmail.com)
 
-## Featured Projects
+## Selected engineering projects
 
-### EcoGotchi — Sustainability Engagement App
-A sustainability-focused web app built during a hackathon to make eco-friendly actions more interactive and rewarding.
+| Project | What I built | Recognition |
+| --- | --- | --- |
+| **[Calcebra](https://calcebra.com)** | AI math coach that analyzes handwritten reasoning, identifies mistakes, and guides students through problems. Full-stack web and iOS development, symbolic mathematics, automated testing, accessibility, and multilingual interfaces. | **Baylor New Venture Competition 2027 — Top 50** |
+| **Ghost Fleet** | Decision-support prototype built with Palantir Foundry, combining data integration, demand modeling, and operational analysis. | **AFS Build — 3rd Place Overall** |
+| **Litmus** | Computer vision and research-data prototype developed at HackPSU. | **HackPSU — Best Use of Tiger Data Winner** |
+| **DocDPT** | Applied AI healthcare prototype developed for a hackathon. | **HopHacks — Top 10 Finalist** |
+| **Independent AI agent platform** | Software for coordinating AI agents and multi-step workflows. | Independent project |
+| **Accessible rotating shelf** | Raspberry Pi-controlled rotating shelving prototype with 3D-printed components, designed around wheelchair accessibility. | Engineering design project |
 
-- Gamifies sustainable habits through challenges and progress tracking
-- Includes features like QR-based challenges, food tracking, and an interactive campus map
-- Combines environmental awareness with playful UI and user engagement
-- Designed to make sustainability feel approachable and motivating
+Some project repositories are intentionally private to protect proprietary code, research data, and collaborator work. Public descriptions focus on the engineering and outcomes; the Calcebra website is available as a live product demonstration.
 
-Tech: Python • Streamlit • Pandas • PyDeck • Computer Vision • UI/UX Design
+## Experience & research
 
-* * *
+**University of Virginia — Clinical Research Data & Software Intern**  
+Develop data-processing workflows for clinical research, including dataset integration, cleaning, and validation. Research data and internal materials are not published here.
 
-### Space Exploration Mission Management System
-A Java-based object-oriented programming project for managing astronauts, missions, and mission data.
+**[AI bias in employment decision-making](https://github.com/pisl1/ai-bias-employment-research)**  
+Honors research on fairness in AI-assisted employment decisions, with a literature review and proposed evaluation methodology.
 
-- Built using core OOP principles like abstraction, inheritance, encapsulation, and polymorphism
-- Reads and manages structured mission data
-- Organizes mission logic through dedicated controller and model classes
-- Focused on clean structure and applying programming fundamentals correctly
+## Technical skills
 
-Tech: Java • OOP • File Handling • Program Design
+- **Languages:** Python, Java, C, R, JavaScript, SQL, HTML/CSS
+- **AI & applied math:** LLM integration, OCR, computer vision, SymPy, AI agent orchestration
+- **Full-stack & data:** FastAPI, PostgreSQL, SQLite, REST APIs, Pandas, Capacitor
+- **Engineering tools:** Git, GitHub, automated testing, Palantir Foundry, Linux
+- **Hardware:** Raspberry Pi, sensor integration, embedded prototyping, 3D printing
+- **Spoken languages:** English and Russian
 
-* * *
+## Education
 
-### Accessible Rotating Shelf Prototype
-An engineering-focused prototype designed to improve shelf accessibility for wheelchair users.
+**George Mason University** — B.S. Computer Science, minor in AI and Ethics, Honors College  
+International study at Curtin University, Australia.
 
-- Uses a Raspberry Pi and motor control to rotate shelving
-- Includes 3D-printed parts for a compact functional prototype
-- Built around accessibility and inclusive design principles
-- Combines hardware, software, and problem-solving for everyday usability
-
-Tech: Raspberry Pi • Embedded Systems • 3D Printing • Prototyping
-
-* * *
-
-### Clinical Data Cleaning & Organization Work
-Data and software support work involving structured healthcare datasets.
-
-- Wrote scripts and workflows to clean, merge, and organize patient-related datasets
-- Helped consolidate data from multiple spreadsheet and table sources
-- Focused on making raw data more analysis-ready
-- Worked carefully within privacy-conscious research settings
-
-Tech: R • Data Cleaning • Spreadsheet Logic • Structured Data
-
-* * *
-
-## Tech Stack
-
-### Languages
-Python • Java • JavaScript • HTML • CSS • R
-
-### Software / Data / Development
-Git • GitHub • VS Code • Streamlit • Pandas • Object-Oriented Programming • Data Cleaning
-
-### Design / Frontend / Creative Tools
-Figma • UI/UX Design • Prototyping • Visual Design
-
-### Hardware / Prototyping
-Raspberry Pi • 3D Printing • Basic Embedded Systems
-
-* * *
-
-## Development Style
-
-User-Focused Thinking: I like building software that feels intuitive, clear, and purposeful
-
-Design + Logic: I enjoy combining technical problem-solving with visual and interface design
-
-Project-Based Learning: I learn best by making real things, debugging them, and improving them
-
-Collaboration: I like a mix of independent work and team-based building
-
-* * *
-
-## Current Focus
-
-- Growing as a software developer through hands-on projects
-- Exploring work at the intersection of software, AI, UX, and data
-- Building projects that are practical, creative, and impact-driven
-- Strengthening both technical depth and design sense
-
-* * *
-
-## Interests
-
-- Human-centered technology
-- Accessibility and inclusive design
-- AI and data-driven tools
-- Creative software projects
-- Sustainability-focused tech
-
-* * *
-
-## Connect
-
-- LinkedIn: www.linkedin.com/in/polina-i-shumilina
-- Email: pshumilina15@gmail.com
-* * *
-
-Thanks for visiting my profile!
+I am interested in software engineering, applied AI, data engineering, and forward-deployed engineering opportunities.
