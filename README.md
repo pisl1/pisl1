@@ -1,44 +1,70 @@
 # Polina Shumilina
 
-**Software & AI Engineer | Founder of Calcebra | Computer Science Student**
+**Software engineering · Applied AI · Data systems**
 
-I build applied AI systems, full-stack software, and data tools that solve real problems. My work spans educational technology, clinical research, decision-support systems, computer vision, and hardware–software integration.
+Founder of [Calcebra](https://calcebra.com) | Clinical research data & software intern at UVA | Computer Science student
 
-[Calcebra](https://calcebra.com) · [LinkedIn](https://www.linkedin.com/in/polina-i-shumilina) · [Email](mailto:pshumilina15@gmail.com)
+[Live product](https://calcebra.com) · [LinkedIn](https://www.linkedin.com/in/polina-i-shumilina) · [Email](mailto:pshumilina15@gmail.com)
 
-## Selected engineering projects
+---
 
-| Project | What I built | Recognition |
-| --- | --- | --- |
-| **[Calcebra](https://calcebra.com)** | AI math coach that analyzes handwritten reasoning, identifies mistakes, and guides students through problems. Full-stack web and iOS development, symbolic mathematics, automated testing, accessibility, and multilingual interfaces. | **Baylor New Venture Competition 2027 — Top 50** |
-| **Ghost Fleet** | Decision-support prototype built with Palantir Foundry, combining data integration, demand modeling, and operational analysis. | **AFS Build — 3rd Place Overall** |
-| **Litmus** | Computer vision and research-data prototype developed at HackPSU. | **HackPSU — Best Use of Tiger Data Winner** |
-| **DocDPT** | Applied AI healthcare prototype developed for a hackathon. | **HopHacks — Top 10 Finalist** |
-| **Independent AI agent platform** | Software for coordinating AI agents and multi-step workflows. | Independent project |
-| **Accessible rotating shelf** | Raspberry Pi-controlled rotating shelving prototype with 3D-printed components, designed around wheelchair accessibility. | Engineering design project |
+## Featured work
 
-Some project repositories are intentionally private to protect proprietary code, research data, and collaborator work. Public descriptions focus on the engineering and outcomes; the Calcebra website is available as a live product demonstration.
+### [Calcebra — AI math coach](projects/calcebra.md)
+**Baylor New Venture Competition 2027 · Top 50**
 
-## Experience & research
+A web and iOS learning platform that identifies mistakes in handwritten mathematical reasoning and guides students through their next step. Combines OCR, LLM integration, symbolic math, multilingual interfaces and automated testing.
+
+[Live demo](https://calcebra.com) · [Engineering case study](projects/calcebra.md)
+
+### [Ghost Fleet — decision support](projects/ghost-fleet.md)
+**AFS Build · 3rd Place Overall**
+
+Operational data integration and demand modeling using Palantir Foundry.
+
+[Engineering case study](projects/ghost-fleet.md)
+
+### [Litmus — applied computer vision](projects/litmus.md)
+**HackPSU · Best Use of Tiger Data Winner**
+
+A team prototype combining computer vision and research-data infrastructure.
+
+[Project case study](projects/litmus.md)
+
+### [DocDPT — healthcare AI](projects/docdpt.md)
+**HopHacks · Top 10 Finalist**
+
+A healthcare-oriented AI prototype developed in a competitive team hackathon.
+
+[Project case study](projects/docdpt.md)
+
+## More engineering work
+
+| Project | Focus |
+| --- | --- |
+| [AI agent platform](projects/agent-platform.md) | Agent orchestration and multi-step workflows |
+| [Accessible rotating shelf](projects/accessible-shelf.md) | Raspberry Pi, motor control, 3D printing and accessibility |
+| [AI bias in employment decisions](https://github.com/pisl1/ai-bias-employment-research) | Honors research and literature review |
+
+## Research experience
 
 **University of Virginia — Clinical Research Data & Software Intern**  
-Develop data-processing workflows for clinical research, including dataset integration, cleaning, and validation. Research data and internal materials are not published here.
+Data integration, cleaning and validation workflows for clinical research. Research datasets and internal materials are not published.
 
-**[AI bias in employment decision-making](https://github.com/pisl1/ai-bias-employment-research)**  
-Honors research on fairness in AI-assisted employment decisions, with a literature review and proposed evaluation methodology.
+## Technologies
 
-## Technical skills
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Java, C, R, JavaScript, SQL, HTML/CSS |
+| Applied AI | LLM integration, OCR, computer vision, SymPy, agent orchestration |
+| Software & data | FastAPI, PostgreSQL, SQLite, REST APIs, Pandas, Capacitor |
+| Engineering | Palantir Foundry, Git, Linux, automated testing |
+| Hardware | Raspberry Pi, sensors, motor control, embedded prototyping |
 
-- **Languages:** Python, Java, C, R, JavaScript, SQL, HTML/CSS
-- **AI & applied math:** LLM integration, OCR, computer vision, SymPy, AI agent orchestration
-- **Full-stack & data:** FastAPI, PostgreSQL, SQLite, REST APIs, Pandas, Capacitor
-- **Engineering tools:** Git, GitHub, automated testing, Palantir Foundry, Linux
-- **Hardware:** Raspberry Pi, sensor integration, embedded prototyping, 3D printing
-- **Spoken languages:** English and Russian
+**Education:** George Mason University — B.S. Computer Science, AI and Ethics minor, Honors College. Study abroad at Curtin University, Australia.
 
-## Education
+**Spoken languages:** English and Russian.
 
-**George Mason University** — B.S. Computer Science, minor in AI and Ethics, Honors College  
-International study at Curtin University, Australia.
+---
 
-I am interested in software engineering, applied AI, data engineering, and forward-deployed engineering opportunities.
+Selected projects are documented as public case studies. Proprietary source code, collaborator-owned materials and private research data are intentionally excluded.
